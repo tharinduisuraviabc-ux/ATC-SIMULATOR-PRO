@@ -1,0 +1,6 @@
+{
+  "name": "AIRSPACE PRO",
+  "description": "Realistic five-physical-runway Air Traffic Control simulator with crosswind intersections, connected taxiway ground routing, stage-based runway unlocks, and seven stage radar themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

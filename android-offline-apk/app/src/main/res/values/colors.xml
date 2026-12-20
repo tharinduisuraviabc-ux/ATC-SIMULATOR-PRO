@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="atc_navy_bg">#02050d</color>
+    <color name="atc_navy_surface">#061224</color>
+    <color name="atc_electric_blue">#0078d4</color>
+    <color name="atc_cyan">#38bdf8</color>
+    <color name="atc_silver">#d4dce6</color>
+</resources>

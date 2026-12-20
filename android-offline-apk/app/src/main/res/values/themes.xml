@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ATCSimulatorPro" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/atc_navy_bg</item>
+        <item name="android:statusBarColor">@color/atc_navy_bg</item>
+        <item name="android:navigationBarColor">@color/atc_navy_bg</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+    <style name="Theme.ATCSimulatorPro.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/atc_navy_bg</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_logo</item>
+        <item name="postSplashScreenTheme">@style/Theme.ATCSimulatorPro</item>
+    </style>
+</resources>
